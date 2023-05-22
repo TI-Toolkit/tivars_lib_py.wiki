@@ -1,5 +1,3 @@
-# TI Vars Wiki
-
 Welcome to the `tivars_lib_py` wiki. Please don't mind the mess while things are getting set up.
 
 This wiki contains documentation for the file formats utilized by TI for its various variable types, as compiled from
