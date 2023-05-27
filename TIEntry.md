@@ -1,0 +1,87 @@
+<table>
+    <thead>
+        <tr>
+            <th>Section</th>
+            <th>Subsection</th>
+            <th>Section Offset</th>
+            <th>Length</th>
+            <th>Type</th>
+            <th>Description</th>
+            <th>Notes</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td></td>
+            <td>Meta Length</td>
+            <td>0</td>
+            <td>2</td>
+            <td><code>uint16</code></td>
+            <td>The length of the meta section of the entry</td>
+            <td>Can be 13 (for flash) or 11 (not for flash)</td>
+        </tr>
+        <tr>
+            <td rowspan=3>Meta</td>
+            <td>Data Length</td>
+            <td>0</td>
+            <td>2</td>
+            <td><code>uint16</code></td>
+            <td>The length of the data section of the entry</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Type ID</td>
+            <td>2</td>
+            <td>1</td>
+            <td><code>uint8</code></td>
+            <td>The type ID of the entry</td>
+            <td>Used the interpret the contents of the data section of the entry</td>
+        </tr>
+        <tr>
+            <td>Name</td>
+            <td>3</td>
+            <td>8</td>
+            <td>Varies</td>
+            <td>The name of the entry</td>
+            <td>Interpretation as text depends on the entry type; see entry pages for details</td>
+        </tr>
+        <tr>
+            <td rowspan=2>Meta<sup><a href=#footnote-1>1</a></sup></td>
+            <td>Version</td>
+            <td>11</td>
+            <td>1</td>
+            <td><code>uint8</code></td>
+            <td>The version number of the entry</td>
+            <td>Only known use is for programs and other tokenized types</td>
+        </tr>
+        <tr>
+            <td>Archived</td>
+            <td>12</td>
+            <td>1</td>
+            <td><code>bool</code></td>
+            <td>Whether the entry is archived</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>Data Length</td>
+            <td>0</td>
+            <td>2</td>
+            <td><code>uint16</code></td>
+            <td>The length of the data section of the entry</td>
+            <td>Repeat of the value found in the meta section</td>
+        </tr>
+        <tr>
+            <td>Data</td>
+            <td>...</td>
+            <td>...</td>
+            <td>...</td>
+            <td>...</td>
+            <td>The data section of the entry</td>
+            <td>See entry pages for subsections</td>
+        </tr>
+    </tbody>
+</table>
+<ol>
+	<li id="footnote-1">If the entry is not for flash chips (i.e. the meta length is 11), these subsections are not present.
+</ol>
