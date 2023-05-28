@@ -35,7 +35,7 @@
             <td>1</td>
             <td><code>Bytes</code></td>
             <td>The product ID for the var</td>
-            <td>Used to identify the model the var was created on<sup><a href="#footnote-1">1</a></sup>, though has no actual functional ramifications</td>
+            <td>Used to identify the model the var was created on<sup>1</sup>, though has no actual functional ramifications</td>
         </tr>
         <tr>
             <td>Comment</td>
@@ -98,7 +98,7 @@
             <td>Interpretation as text depends on the entry type; see entry pages for details</td>
         </tr>
         <tr>
-            <td rowspan=2>Meta<sup><a href="#footnote-2">2</a></sup></td>
+            <td rowspan=2>Meta<sup>2</sup></td>
             <td>Version</td>
             <td>11</td>
             <td>1</td>
