@@ -23,7 +23,6 @@ Every var file has two parts: a _header_ and a number of _entries_, where an ent
             <td>The file magic for the var</td>
             <td>
                 <ul>
-                    <li>Used to identify if the file is intended for the TI-82 (<code>**TI82**</code>), TI-83 (<code>**TI83**</code>), or TI-83+ and onward (<code>**TI83F*</code>)
                 </ul>
             </td>
         </tr>
@@ -47,8 +46,8 @@ Every var file has two parts: a _header_ and a number of _entries_, where an ent
             <td>The product ID for the var</td>
             <td>
                 <ul>
-                    <li>Used to identify the model the var was created on, though has no actual functional ramifications
-                    <li>Does not constitute a 1-to-1 mapping to distinct models
+                    <li>The exact meaning and interpretation of these bytes is not yet determined.
+                    <li>These bytes are set by different export tools and can often be "incorrect" without causing issues.
                 </ul>
             </td>
         </tr>
@@ -87,9 +86,9 @@ Every var file has two parts: a _header_ and a number of _entries_, where an ent
             <td>The length of the meta section of the entry</td>
             <td>
                 <ul>
-                    <li>Indicates if the entry is suitable for a flash chip (13) or not (11)
-                    <li>If equal to 13, the entry contains the starred meta subsections
-                    <li>If equal to 11, the entry lacks the starred meta subsections
+                    <li>Indicates if the entry is suitable for a flash chip (13) or not (11).
+                    <li>If equal to 13, the entry contains the starred meta subsections.
+                    <li>If equal to 11, the entry lacks the starred meta subsections.
                 </ul>
             </td>
         </tr>
@@ -110,7 +109,8 @@ Every var file has two parts: a _header_ and a number of _entries_, where an ent
             <td>The type ID of the entry</td>
             <td>
                 <ul>
-                    <li>Used the interpret the contents of the data section of the entry
+                    <li>The type determines how the contents of the data section of the entry are interpreted.
+                    <li>Real subtypes have the same type ID.
                 </ul>
             </td>
         </tr>
@@ -122,7 +122,7 @@ Every var file has two parts: a _header_ and a number of _entries_, where an ent
             <td>The name of the entry</td>
             <td>
                 <ul>
-                    <li>Interpretation as text depends on the entry type; see entry pages for details
+                    <li>Interpretation as text depends on the entry type; see entry pages for details.
                 </ul>
             </td>
         </tr>
@@ -134,7 +134,8 @@ Every var file has two parts: a _header_ and a number of _entries_, where an ent
             <td>The version number of the entry</td>
             <td>
                 <ul>
-                    <li>Only known use is for programs and other tokenized types
+                    <li>Tokenized types set this value to determine OS compatibility.
+                    <li>Types exclusive to color models set this value to warn against monochrome transfers.
                 </ul>
             </td>
         </tr>
@@ -155,7 +156,7 @@ Every var file has two parts: a _header_ and a number of _entries_, where an ent
             <td>The length of the data section of the entry</td>
             <td>
                 <ul>
-                    <li>Repeat of the value found in the meta section
+                    <li>This is a repeat of the value found in the meta section.
                 </ul>
             </td>
         </tr>
@@ -168,7 +169,7 @@ Every var file has two parts: a _header_ and a number of _entries_, where an ent
             <td>The data section of the entry</td>
             <td>
                 <ul>
-                    <li>See entry pages for subsections
+                    <li>See entry pages for subsections.
                 </ul>
             </td>
         </tr>
@@ -207,7 +208,7 @@ Every var file has two parts: a _header_ and a number of _entries_, where an ent
             <td>The total length of all entries in the var</td>
             <td>
                 <ul>
-                    <li>Should be 57 less than the total var size
+                    <li>This should always be 57 less than the total var size.
                 </ul>
             </td>
         </tr>
@@ -228,7 +229,7 @@ Every var file has two parts: a _header_ and a number of _entries_, where an ent
             <td>Subsequent entries in the var</td>
             <td>
                 <ul>
-                    <li>Most vars contain only one entry
+                    <li>Most vars contain only one entry.
                 </ul>
             </td>
         </tr>
@@ -241,7 +242,7 @@ Every var file has two parts: a _header_ and a number of _entries_, where an ent
             <td>The checksum for the var</td>
             <td>
                 <ul>
-                    <li>Equal to the lower 2 bytes of the sum of all bytes in the entries
+                    <li>This is equal to the lower 2 bytes of the sum of all bytes in the entries.
                 </ul>
             </td>
         </tr>
