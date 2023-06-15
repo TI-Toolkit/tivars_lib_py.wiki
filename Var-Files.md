@@ -110,7 +110,7 @@ Every var file has two parts: a _header_ and a number of _entries_, where an ent
             <td>The type ID of the entry</td>
             <td>
                 <ul>
-                    <li>Used to interpret the contents of the data section of the entry
+                    <li>Used the interpret the contents of the data section of the entry
                 </ul>
             </td>
         </tr>
