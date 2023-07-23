@@ -226,7 +226,7 @@
             </td>
         </tr>
         <tr>
-            <td>u(nMin + 1)</td>
+            <td>u(nMin+1)</td>
             <td>156</td>
             <td>9</td>
             <td><code>TIReal</code></td>
@@ -237,7 +237,7 @@
             </td>
         </tr>
         <tr>
-            <td>v(nMin + 1)</td>
+            <td>v(nMin+1)</td>
             <td>165</td>
             <td>9</td>
             <td><code>TIReal</code></td>
@@ -283,7 +283,7 @@
             </td>
         </tr>
         <tr>
-            <td>w(nMin + 1)</td>
+            <td>w(nMin+1)</td>
             <td>201</td>
             <td>9</td>
             <td><code>TIReal</code></td>
@@ -524,7 +524,7 @@
             </td>
         </tr>
         <tr>
-            <td>u(nMin + 1)</td>
+            <td>u(nMin+1)</td>
             <td>155</td>
             <td>9</td>
             <td><code>TIReal</code></td>
@@ -535,7 +535,7 @@
             </td>
         </tr>
         <tr>
-            <td>v(nMin + 1)</td>
+            <td>v(nMin+1)</td>
             <td>164</td>
             <td>9</td>
             <td><code>TIReal</code></td>
@@ -581,7 +581,7 @@
             </td>
         </tr>
         <tr>
-            <td>w(nMin + 1)</td>
+            <td>w(nMin+1)</td>
             <td>200</td>
             <td>9</td>
             <td><code>TIReal</code></td>
