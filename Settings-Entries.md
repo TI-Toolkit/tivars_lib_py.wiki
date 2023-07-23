@@ -32,7 +32,7 @@
             <td>...</td>
             <td>...</td>
             <td>...</td>
-            <td>...</td>
+            <td></td>
         </tr>
         <tr>
             <td rowspan=23>Data</td>
@@ -330,7 +330,7 @@
             <td>...</td>
             <td>...</td>
             <td>...</td>
-            <td>...</td>
+            <td></td>
         </tr>
         <tr>
             <td rowspan=23>Data</td>
@@ -628,7 +628,7 @@
             <td>...</td>
             <td>...</td>
             <td>...</td>
-            <td>...</td>
+            <td></td>
         </tr>
         <tr>
             <td rowspan=2>Data</td>
