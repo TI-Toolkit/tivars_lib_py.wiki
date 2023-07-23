@@ -561,7 +561,7 @@
             <td>182</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>the 𝑛 increment for sequential plots</td>
+            <td>The 𝑛 increment for sequential plots</td>
             <td>
                 <ul>
                     <li>Must be an integer
@@ -573,7 +573,7 @@
             <td>191</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>the pixel separation of points in a function plot</td>
+            <td>The pixel separation of points in a function plot</td>
             <td>
                 <ul>
                     <li>Must be an integer in [1,8]
@@ -585,7 +585,7 @@
             <td>200</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>the initial value of <i>w</i> at 𝑛Min + 1</td>
+            <td>The initial value of <i>w</i> at 𝑛Min + 1</td>
             <td>
                 <ul>
                 </ul>
