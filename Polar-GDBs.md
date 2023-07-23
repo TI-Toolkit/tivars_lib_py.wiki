@@ -56,7 +56,7 @@
             <td>The flags for the extended mode settings</td>
             <td>
                 <ul>
-                    <li>ExprOn/Off and sequence plot offsets for sequence mode
+                    <li>ExprOn/Off
                 </ul>
             </td>
         </tr>
