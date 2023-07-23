@@ -67,7 +67,7 @@
             <td>The flags for the extended mode settings</td>
             <td>
                 <ul>
-                    <li>ExprOn/Off and sequence plot offsets for sequence mode
+                    <li>ExprOn/Off and sequence plot offsets
                 </ul>
             </td>
         </tr>
@@ -76,7 +76,7 @@
             <td>7</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The leftmost graphscreen coordinate</td>
+            <td>The X-coordinate of the left edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -87,7 +87,7 @@
             <td>16</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The rightmost graphscreen coordinate</td>
+            <td>The X-coordinate of the right edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -98,7 +98,7 @@
             <td>25</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The separation between ticks on the horizontal axis</td>
+            <td>The separation between ticks on the X-axis</td>
             <td>
                 <ul>
                 </ul>
@@ -109,7 +109,7 @@
             <td>34</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The bottommost graphscreen coordinate</td>
+            <td>The Y-coordinate of the bottom edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -120,7 +120,7 @@
             <td>43</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The topmost graphscreen coordinate</td>
+            <td>The Y-coordinate of the top edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -131,7 +131,7 @@
             <td>52</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The separation between ticks on the vertical axis</td>
+            <td>The separation between ticks on the Y-axis</td>
             <td>
                 <ul>
                 </ul>
@@ -142,7 +142,7 @@
             <td>61</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The initial value of n for sequential plots</td>
+            <td>The initial value of 𝑛 for sequential plots</td>
             <td>
                 <ul>
                     <li>Must be an integer
@@ -150,11 +150,11 @@
             </td>
         </tr>
         <tr>
-            <td>nMax</td>
+            <td>𝑛Max</td>
             <td>70</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The final value of n</td>
+            <td>The final value of 𝑛</td>
             <td>
                 <ul>
                     <li>Must be an integer
@@ -162,33 +162,33 @@
             </td>
         </tr>
         <tr>
-            <td>u(nMin)</td>
+            <td>u(𝑛Min)</td>
             <td>79</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The initial value of u at nMin</td>
+            <td>The initial value of <i>u</i> at 𝑛Min</td>
             <td>
                 <ul>
                 </ul>
             </td>
         </tr>
         <tr>
-            <td>v(nMin)</td>
+            <td>v(𝑛Min)</td>
             <td>88</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The initial value of v at nMin</td>
+            <td>The initial value of <i>v</i> at 𝑛Min</td>
             <td>
                 <ul>
                 </ul>
             </td>
         </tr>
         <tr>
-            <td>nMin</td>
+            <td>𝑛Min</td>
             <td>97</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>the initial value of n for sequential equations</td>
+            <td>the initial value of 𝑛</td>
             <td>
                 <ul>
                     <li>Must be an integer
@@ -196,33 +196,33 @@
             </td>
         </tr>
         <tr>
-            <td>u(nMin + 1)</td>
+            <td>u(𝑛Min+1)</td>
             <td>106</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The initial value of u at nMin + 1</td>
+            <td>The initial value of <i>u</i> at 𝑛Min + 1</td>
             <td>
                 <ul>
                 </ul>
             </td>
         </tr>
         <tr>
-            <td>v(nMin + 1)</td>
+            <td>v(𝑛Min+1)</td>
             <td>115</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The initial value of v at nMin + 1</td>
+            <td>The initial value of <i>v</i> at 𝑛Min + 1</td>
             <td>
                 <ul>
                 </ul>
             </td>
         </tr>
         <tr>
-            <td>w(nMin)</td>
+            <td>w(𝑛Min)</td>
             <td>124</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The initial value of w at nMin</td>
+            <td>The initial value of <i>w</i> at 𝑛Min</td>
             <td>
                 <ul>
                 </ul>
@@ -233,7 +233,7 @@
             <td>133</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The n increment for sequential plots</td>
+            <td>The 𝑛 increment for sequential plots</td>
             <td>
                 <ul>
                     <li>Must be an integer
@@ -241,11 +241,11 @@
             </td>
         </tr>
         <tr>
-            <td>w(nMin + 1)</td>
+            <td>w(𝑛Min+1)</td>
             <td>142</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The initial value of w at nMin + 1</td>
+            <td>The initial value of <i>w</i> at 𝑛Min + 1</td>
             <td>
                 <ul>
                 </ul>
@@ -365,7 +365,7 @@
             <td>7</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The leftmost graphscreen coordinate</td>
+            <td>The X-coordinate of the left edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -376,7 +376,7 @@
             <td>16</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The rightmost graphscreen coordinate</td>
+            <td>The X-coordinate of the right edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -387,7 +387,7 @@
             <td>25</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The separation between ticks on the horizontal axis</td>
+            <td>The separation between ticks on the X-axis</td>
             <td>
                 <ul>
                 </ul>
@@ -398,7 +398,7 @@
             <td>34</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The bottommost graphscreen coordinate</td>
+            <td>The Y-coordinate of the bottom edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -409,7 +409,7 @@
             <td>43</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The topmost graphscreen coordinate</td>
+            <td>The Y-coordinate of the top edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -420,7 +420,7 @@
             <td>52</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The separation between ticks on the vertical axis</td>
+            <td>The separation between ticks on the Y-axis</td>
             <td>
                 <ul>
                 </ul>
@@ -431,7 +431,7 @@
             <td>61</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The initial value of n for sequential plots</td>
+            <td>The initial value of 𝑛 for sequential plots</td>
             <td>
                 <ul>
                     <li>Must be an integer
@@ -439,11 +439,11 @@
             </td>
         </tr>
         <tr>
-            <td>nMax</td>
+            <td>𝑛Max</td>
             <td>70</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The final value of n</td>
+            <td>The final value of 𝑛</td>
             <td>
                 <ul>
                     <li>Must be an integer
@@ -451,22 +451,22 @@
             </td>
         </tr>
         <tr>
-            <td>u(nMin)</td>
+            <td>u(𝑛Min)</td>
             <td>79</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The initial value of u at nMin</td>
+            <td>The initial value of <i>u</i> at 𝑛Min</td>
             <td>
                 <ul>
                 </ul>
             </td>
         </tr>
         <tr>
-            <td>v(nMin)</td>
+            <td>v(𝑛Min)</td>
             <td>88</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The initial value of v at nMin</td>
+            <td>The initial value of <i>v</i> at 𝑛Min</td>
             <td>
                 <ul>
                 </ul>
@@ -477,7 +477,7 @@
             <td>97</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>the initial value of n for sequential equations</td>
+            <td>the initial value of 𝑛 for sequential plots</td>
             <td>
                 <ul>
                     <li>Must be an integer
@@ -485,33 +485,33 @@
             </td>
         </tr>
         <tr>
-            <td>u(nMin + 1)</td>
+            <td>u(𝑛Min+1)</td>
             <td>106</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The initial value of u at nMin + 1</td>
+            <td>The initial value of u at 𝑛Min + 1</td>
             <td>
                 <ul>
                 </ul>
             </td>
         </tr>
         <tr>
-            <td>v(nMin + 1)</td>
+            <td>v(𝑛Min+1)</td>
             <td>115</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The initial value of v at nMin + 1</td>
+            <td>The initial value of <i>v</i> at 𝑛Min + 1</td>
             <td>
                 <ul>
                 </ul>
             </td>
         </tr>
         <tr>
-            <td>w(nMin)</td>
+            <td>w(𝑛Min)</td>
             <td>124</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The initial value of w at nMin</td>
+            <td>The initial value of <i>w</i> at 𝑛Min</td>
             <td>
                 <ul>
                 </ul>
@@ -522,7 +522,7 @@
             <td>133</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The n increment for sequential plots</td>
+            <td>The 𝑛 increment for sequential plots</td>
             <td>
                 <ul>
                     <li>Must be an integer
@@ -530,11 +530,11 @@
             </td>
         </tr>
         <tr>
-            <td>w(nMin + 1)</td>
+            <td>w(𝑛Min+1)</td>
             <td>142</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The initial value of w at nMin + 1</td>
+            <td>The initial value of <i>w</i> at 𝑛Min + 1</td>
             <td>
                 <ul>
                 </ul>
@@ -637,7 +637,7 @@
             <td>The flags for extended color mode settings</td>
             <td>
                 <ul>
-                    <li>Only DetectAsymptotesOn/Off is stored here
+                    <li>DetectAsymptotesOn/Off
                 </ul>
             </td>
         </tr>
