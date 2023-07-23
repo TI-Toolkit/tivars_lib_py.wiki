@@ -129,7 +129,7 @@
             <td>7</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The leftmost graphscreen coordinate</td>
+            <td>The X-coordinate of the left edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -140,7 +140,7 @@
             <td>16</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The rightmost graphscreen coordinate</td>
+            <td>The X-coordinate of the right edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -151,7 +151,7 @@
             <td>25</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The separation between ticks on the horizontal axis</td>
+            <td>The separation between ticks on the X-axis</td>
             <td>
                 <ul>
                 </ul>
@@ -162,7 +162,7 @@
             <td>34</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The bottommost graphscreen coordinate</td>
+            <td>The Y-coordinate of the bottom edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -173,7 +173,7 @@
             <td>43</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The topmost graphscreen coordinate</td>
+            <td>The Y-coordinate of the top edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -184,7 +184,7 @@
             <td>52</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The separation between ticks on the vertical axis</td>
+            <td>The separation between ticks on the Y-axis</td>
             <td>
                 <ul>
                 </ul>
@@ -208,7 +208,7 @@
     </thead>
     <tbody>
         <tr>
-            <td rowspan=15>Data</td>
+            <td rowspan=16>Data</td>
             <td>Length</td>
             <td>0</td>
             <td>2</td>
@@ -260,7 +260,7 @@
             <td>7</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The leftmost graphscreen coordinate</td>
+            <td>The X-coordinate of the left edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -271,7 +271,7 @@
             <td>16</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The rightmost graphscreen coordinate</td>
+            <td>The X-coordinate of the right edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -282,7 +282,7 @@
             <td>25</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The separation between ticks on the horizontal axis</td>
+            <td>The separation between ticks on the X-axis</td>
             <td>
                 <ul>
                 </ul>
@@ -293,7 +293,7 @@
             <td>34</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The bottommost graphscreen coordinate</td>
+            <td>The Y-coordinate of the bottom edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -304,7 +304,7 @@
             <td>43</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The topmost graphscreen coordinate</td>
+            <td>The Y-coordinate of the top edge of the graphscreen</td>
             <td>
                 <ul>
                 </ul>
@@ -315,11 +315,18 @@
             <td>52</td>
             <td>9</td>
             <td><code>TIReal</code></td>
-            <td>The separation between ticks on the vertical axis</td>
+            <td>The separation between ticks on the Y-axis</td>
             <td>
                 <ul>
                 </ul>
             </td>
+        </tr>
+        <tr>
+            <td>...</td>
+            <td>...</td>
+            <td>...</td>
+            <td>...</td>
+            <td>...</td>
         </tr>
         <tr>
             <td>Grid Color</td>
