@@ -13,6 +13,7 @@ The format is divided into six parts:
 5. **Author Name**: A length-prefixed ASCII string of up to 24 bytes containing identification information for the author. Applications MUST fail to parse this DataComment if the length is larger than 24 bytes. Applications MAY further restrict the length of this field to reserve bytes for application-specific data but MUST NOT fail to parse DataComments produced by other tools that do not further restrict the length.
 6. **Extra Data**: Applications MAY insert `24 - len(author_name)` bytes of application-specific data after the author name. (how should this be preserved if another DataComment-aware application touches the file?)
 
+These bytes MUST be placed in the `comment` field of applicable files.
 ## Tool IDs in use:
 ...
 
