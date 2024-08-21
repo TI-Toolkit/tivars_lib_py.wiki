@@ -3,7 +3,7 @@ TI's file format allows a comment with 42 bytes of arbitrary data. As of the wri
 # Definitions
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED",  "MAY", and "OPTIONAL" in this document are to be interpreted as described in [RFC 2119](https://datatracker.ietf.org/doc/html/rfc2119).
 
-An application or tool is _DataComment-aware_ if it can export 8x files with the comment field set to a DataComment. DataComment-aware applications MUST default to exporting DataComments or a successor specification.
+An application or tool is _DataComment-aware_ if it can export 8x files with the comment field set to a DataComment. DataComment-aware applications MUST default to exporting files with the comment set to a DataComment or a successor specification.
 
 # Format
 ![final](https://github.com/user-attachments/assets/b45b2a38-37df-44d0-ad80-86c035ea7ba0)
